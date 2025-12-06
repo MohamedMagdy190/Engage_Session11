@@ -1,0 +1,454 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+*{
+    margin: 0;
+    font-family: var(--pfont);
+}
+:root {
+    --pcolor:#4caf50;
+    --bgcolor:#f8f8f8;
+    --subtitlecolor:#888;
+    --containerWidth:85%;
+    --pfont:"Open Sans", sans-serif;
+}
+.header {
+    width: 100%;
+    height: 100vh;
+    background: 
+    linear-gradient(rgba(0, 0, 0, 0.674), rgba(0, 0, 0, 0.674)),
+    url("../img/business-2.jpg");
+    /* سيرش هنا من اجل ظهور الصورة ف عملت ال "../" علشلن الصورة تطلع من فولدر الاستايل وتروح ل فولدر ال اميج */
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+}
+
+.about {
+    width: 80%;
+    height: 50vh;
+    text-align: center;
+    color: white;
+    line-height: 70px;
+}
+.about h3 {
+    font-size: 22px;
+    font-weight: lighter;
+}
+
+.about p {
+    font-size: 50px;
+} 
+.about button {
+    padding: 16px 30px;
+    border: none;
+    border-radius: 2px;
+    background: var(--pcolor);
+    color: white;
+    margin-left: 15px;
+    font-weight: 500;
+    text-transform: uppercase;
+}
+.navbar {
+    width: var(--containerWidth);
+    height: 70px;
+    position: fixed;
+    top: 0;
+    left: 50%;
+    transform: translate(-50%);
+    display: flex;
+    flex-flow: row nowrap;
+    justify-content: space-between;
+    transition: 1s;
+}
+
+.navbar-white {
+    transition: 1s;
+    width: 100%;
+    height: 70px;
+    position: fixed;
+    top: 0;
+    left: 50%;
+    transform: translate(-50%);
+    display: flex;
+    flex-flow: row nowrap;
+    justify-content: space-between;
+    background-color: white;
+}
+.navbar--logo , .navbar--links {
+    height: 100%;
+}
+
+.navbar--logo {
+    width: 15%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.navbar--logo  img {
+    width: 136px;
+    height: 36px;
+}
+
+.navbar--links {
+    width: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.navbar--links ul {
+    display: flex;
+    /* margin-top: 10px; */
+}
+
+.navbar--links ul li {
+    margin-left: 25px;
+    list-style-type: none;
+    padding: 24px 0;
+}
+.navbar--links ul li:nth-child(1){
+    border-top:4px solid var(--pcolor);
+    box-sizing: border-box;
+}
+.navbar--links ul li a  , .navbar--links button {
+    text-transform: uppercase;
+} 
+.navbar--links ul li a {
+    text-decoration: none;
+    color: white;
+    font-weight: 500;
+    font-size: 15px;
+}
+.navbar--links  button {
+    padding: 10px 25px;
+    border: none;
+    border-radius: 2px;
+    background: white;
+    color: black;
+    margin-left: 15px;
+    font-weight: 500;
+}
+
+.The_container {
+  width: 80%;
+  text-align: center;
+  margin: auto;
+  padding: 40px 0;
+}
+
+.items {
+  width: 30%;
+  height: 100%;
+  display: inline-block;
+  margin: 0 1% 20px 1%;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  text-align: left;
+  border-radius: 4px;
+  overflow: hiddeen;
+}
+
+.items img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.The_container h2 {
+  margin-bottom: 5px;
+}
+
+.items h3 {
+  margin: 10px 15px;
+}
+
+.items p {
+  margin: 0 15px 15px 15px;
+  color: #666;
+}
+
+.item a {
+    display: block;
+    margin: 0 15px 15px 15px;
+  }
+.container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+p {
+    color: #666;
+    font-size: 0.9em;
+    line-height: 1.5;
+}
+}
+
+.card {
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 20px;
+    text-align: center;
+    width: 30%;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+
+    i{
+    color: var(--pcolor);
+    }
+}
+.icon {
+    font-size: 2em;
+    color: #28a745;
+    margin-bottom: 10px;
+}
+
+h3 {
+    color: #333;
+    margin: 10px 0;
+}
+
+
+.history {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  padding: 80px 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+  list-style-type: none;
+   color: #666;
+  line-height: 1.6;
+
+  i{
+    color: var(--pcolor);
+    }
+
+}
+.container .button{
+background: var(--pcolor);
+  color: white;
+  padding: 10px 20px;
+  display: inline-block;
+  margin-top: 20px;
+  font-size:p 15x;
+  border-radius: 4px;
+  text-decoration: none;
+  line-height: 2;
+}
+
+.hero .btn {
+   background: var(--pcolor);
+  color: white;
+  padding: 10px 20px;
+  display: inline-block;
+  margin-top: 20px;
+  font-size:p 15x;
+  border-radius: 4px;
+  text-decoration: none;
+  line-height: 2;
+}
+.title {
+  font-size: 25px;
+}
+.my-img {
+  width: 550px;
+  height: auto;
+}
+.bubble{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+ color:   var(--pcolor);
+ margin-bottom: 40px;
+}
+.item_2 {
+  width: 30%;
+  height: 100%;
+  display: inline-block;
+  border-radius: 8px;
+  background: #e2e1e1;
+  padding: 5px;
+  color: #9a9999;
+  line-height: 1.6;
+  margin-top: 35px;
+
+  p {
+  color: #666;
+  line-height: 1.6;
+}
+}
+.company{
+margin-top: 20px;
+ color: #000000;
+  line-height: 1.6;
+}
+.stats-container {
+  display: flex; 
+  justify-content: space-around; 
+  text-align: center;
+  padding-top: 20px;
+  margin-top: 100px;
+  margin-bottom: 40px;
+}
+.stat-item {
+  color: gray;
+}
+.stat-item i {
+  font-size: 40px;
+  margin-top: 20px;
+}
+.stat-item .number {
+  font-size: 40px;
+  font-weight: bold;
+}
+
+.hero {
+  background: url('../img/constellations.jpg') no-repeat center center/cover;             
+/* سيرش هنا من اجل ظهور الصورة ف عملت ال "../" علشلن الصورة تطلع من فولدر الاستايل وتروح ل فولدر ال اميج */
+  height: 70vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: rgb(252, 252, 252);
+  margin-bottom: 70px;
+
+h1 {
+color: #ffffff;
+line-height: 1.6;
+margin-bottom: 70px;
+}
+
+p {
+  color: #ffffff;
+  line-height: 1.6;
+}
+}
+
+.services-section {
+    text-align: center;
+    padding: 40px 20px;
+}
+
+h2 {
+    color: #333;
+    font-size: 2.5em;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    color: #666;
+    font-size: 1.1em;
+    margin-bottom: 30px;
+}
+
+.about_container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.The_card {
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 20px;
+    width: 25%;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+.The_card h3 {
+    color: #333;
+    margin: 10px 0;
+}
+
+.The_card p {
+    color: #666;
+    font-size: 0.9em;
+    line-height: 1.5;
+}
+
+
+
+.The_header {
+   background-color: #f9f9f9;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    gap: 30px;
+    direction: ltr; 
+    max-width: 100%;
+    overflow: hidden;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.The_logo{
+    width: auto; 
+    object-fit: contain; 
+    flex-shrink: 1; 
+    height: 40px;
+    max-width: 150px;
+}
+
+.cta-section {
+    background-color: #28a745;
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.cta-section h2 {
+    margin: 0;
+    font-size: 2em;
+    color: white;
+}
+
+.cta-section p {
+    margin: 10px 0;
+    font-size: 1.1em;
+}
+
+.cta-section button {
+    background-color: white;
+    color: #000000;
+    border: none;
+    padding: 10px 20px;
+    font-size: 1em;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.footer {
+    background-color: #1a1a1a;
+    color: #ccc;
+    display: flex;
+    justify-content: space-around;
+    padding: 40px 20px;
+    flex-wrap: wrap;
+}
+
+.footer-column {
+    flex: 1;
+    min-width: 200px;
+    margin: 10px;
+}
+
+.footer-column h4 {
+    color: #fff;
+    margin-bottom: 10px;
+}
+
+.footer-column p {
+    margin: 5px 0;
+}
